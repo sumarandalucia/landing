@@ -1,0 +1,9 @@
+{
+  "$schema": "https://app.sable.moe/well-known-sable.schema.json",
+  "branding": {
+    "appName": "Sumar Andalucía",
+    "lightThemeUrl": "/sable/agora-sumar.sable.css",
+    "darkThemeUrl": "/sable/agora-sumar-oscuro.sable.css"
+  },
+  "settingsDefaults": { "theme": "system" }
+}

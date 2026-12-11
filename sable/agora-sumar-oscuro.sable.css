@@ -1,0 +1,90 @@
+/*
+@sable-theme
+id: agora-sumar-oscuro
+name: Agora Sumar Oscuro
+author: Sumar Andalucía
+kind: dark
+contrast: low
+tags: custom
+fullThemeUrl: https://sumarandalucia.org/agora-sumar-oscuro.sable.css
+*/
+
+body.sable-remote-theme {
+  /* Fondo */
+  --sable-bg-container: #18181b;
+  --sable-bg-container-hover: #27272a;
+  --sable-bg-container-active: #3f3f46;
+  --sable-bg-container-line: #3f3f46;
+  --sable-bg-on-container: #fafafa;
+  /* Superficie */
+  --sable-surface-container: #1f1f23;
+  --sable-surface-container-hover: #27272a;
+  --sable-surface-container-active: #3f3f46;
+  --sable-surface-container-line: #3f3f46;
+  --sable-surface-on-container: #fafafa;
+  /* Superficie variante */
+  --sable-surface-var-container: #27272a;
+  --sable-surface-var-container-hover: #3f3f46;
+  --sable-surface-var-container-active: #52525b;
+  --sable-surface-var-container-line: #71717a;
+  --sable-surface-var-on-container: #d4d4d8;
+  /* Primario (rojo Sumar) */
+  --sable-primary-main: #e51c55;
+  --sable-primary-main-hover: #f43f6b;
+  --sable-primary-main-active: #fb7194;
+  --sable-primary-main-line: #fda4b8;
+  --sable-primary-on-main: #ffffff;
+  --sable-primary-container: #4c0f22;
+  --sable-primary-container-hover: #5e1429;
+  --sable-primary-container-active: #721a33;
+  --sable-primary-container-line: #8a2140;
+  --sable-primary-on-container: #fecdd3;
+  /* Secundario (negro y grises de Ágora) */
+  --sable-sec-main: #e4e4e7;
+  --sable-sec-main-hover: #d4d4d8;
+  --sable-sec-main-active: #a1a1aa;
+  --sable-sec-main-line: #71717a;
+  --sable-sec-on-main: #18181b;
+  --sable-sec-container: #27272a;
+  --sable-sec-container-hover: #3f3f46;
+  --sable-sec-container-active: #52525b;
+  --sable-sec-container-line: #71717a;
+  --sable-sec-on-container: #e4e4e7;
+  /* Éxito */
+  --sable-success-main: #d4d4d8;
+  --sable-success-main-hover: #e4e4e7;
+  --sable-success-main-active: #f4f4f5;
+  --sable-success-main-line: #fafafa;
+  --sable-success-on-main: #18181b;
+  --sable-success-container: #27272a;
+  --sable-success-container-hover: #3f3f46;
+  --sable-success-container-active: #52525b;
+  --sable-success-container-line: #71717a;
+  --sable-success-on-container: #e4e4e7;
+  /* Aviso */
+  --sable-warn-main: #f59e0b;
+  --sable-warn-main-hover: #fbbf24;
+  --sable-warn-main-active: #fcd34d;
+  --sable-warn-main-line: #fde68a;
+  --sable-warn-on-main: #1c1917;
+  --sable-warn-container: #451a03;
+  --sable-warn-container-hover: #572305;
+  --sable-warn-container-active: #6b2c07;
+  --sable-warn-container-line: #823810;
+  --sable-warn-on-container: #fde68a;
+  /* Crítico */
+  --sable-crit-main: #ef4444;
+  --sable-crit-main-hover: #f87171;
+  --sable-crit-main-active: #fca5a5;
+  --sable-crit-main-line: #fecaca;
+  --sable-crit-on-main: #1c0a0a;
+  --sable-crit-container: #450a0a;
+  --sable-crit-container-hover: #5a0d0d;
+  --sable-crit-container-active: #6e1010;
+  --sable-crit-container-line: #8b1515;
+  --sable-crit-on-container: #fecaca;
+  /* Otros */
+  --sable-focus-ring: rgba(229, 28, 85, 0.5);
+  --sable-shadow: rgba(0, 0, 0, 0.5);
+  --sable-overlay: rgba(0, 0, 0, 0.6);
+}
